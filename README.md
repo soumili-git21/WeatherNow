@@ -118,3 +118,7 @@ See [.env.example](.env.example) for the template:
 
 - **UV Index:** OpenWeatherMap's free `/data/2.5/weather` and `/data/2.5/forecast` endpoints do not return UV index values, so the UV card displays `-- (Unavailable)` unless supplied.
 - **Weather Alerts:** Severe-weather alerts are computed by `lambda_function.py` from OpenWeatherMap's 48-hour forecast slots (rain volume/probability, thunderstorm codes, and wind gusts) and are not official government weather warnings.
+
+LIVE WEBSITE
+WeatherNow
+[Click here to visit WeatherNow](http://weathernow-frontend.s3-website-us-east-1.amazonaws.com/)
